@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hostería Renca · Junto al río Conlara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F7F4;--surface:#FFFFFF;--ink:#1D2B28;--muted:#55665F;--river:#12413F;--river-ink:#F3F7F4;--willow:#5E8A4F;--sun:#E8B84A;--line:#D4E0D8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1A18;--surface:#152623;--ink:#E6EFEA;--muted:#9DB0A8;--river:#0A2E2C;--river-ink:#E6EFEA;--willow:#8DBB7B;--line:#26403B}}
+:root[data-theme="dark"]{--bg:#0E1A18;--surface:#152623;--ink:#E6EFEA;--muted:#9DB0A8;--river:#0A2E2C;--river-ink:#E6EFEA;--willow:#8DBB7B;--line:#26403B}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.hero{background:var(--river);color:var(--river-ink);position:relative;overflow:hidden;padding:72px 0 0}
+.hero h1{font-size:clamp(2.6rem,9vw,5.2rem);font-weight:800;letter-spacing:-.02em;max-width:11ch}
+.hero p{max-width:34ch;font-size:1.2rem;margin:18px 0 28px;opacity:.9}
+.btn{display:inline-block;background:var(--sun);color:#2A2008;font-weight:600;padding:14px 24px;border-radius:999px;text-decoration:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn.alt{background:transparent;color:inherit;border:2px solid currentColor;margin-left:8px}
+.scape{display:block;width:100%;height:auto;margin-top:36px}
+section{padding:64px 0}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:1.2rem;margin-bottom:6px}
+.card p{margin:0;color:var(--muted)}
+.about{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
+.about p{color:var(--muted);max-width:60ch}
+.rate{background:var(--river);color:var(--river-ink);border-radius:14px;padding:28px}
+.rate b{font:800 3.4rem "Bricolage Grotesque",sans-serif;color:var(--sun)}
+.contact{background:var(--river);color:var(--river-ink);border-radius:20px;padding:40px 28px}
+.contact p{margin:6px 0}
+.note{font-size:.9rem;color:var(--muted);text-align:center;padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px))}
+@media (prefers-reduced-motion:no-preference){.hero h1{animation:rise .8s ease both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<h1>Hostería Renca</h1>
+<p>Habitaciones, pileta y camping a orillas del río Conlara, en Renca, San Luis.</p>
+<a class="btn" href="https://wa.me/5492664168956?text=Hola%2C%20quiero%20consultar%20disponibilidad">Consultar por WhatsApp</a>
+<a class="btn alt" href="#servicios">Ver servicios</a>
+</div>
+<svg class="scape" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 140 L120 70 L220 120 L360 40 L500 115 L640 55 L790 120 L900 80 L1000 125 V200 H0Z" fill="#1E5A52"/>
+<path d="M0 165 L150 115 L300 150 L450 105 L620 155 L780 110 L1000 160 V200 H0Z" fill="#2F7A5A"/>
+<path d="M0 182 Q125 160 250 182 T500 182 T750 182 T1000 182 V200 H0Z" fill="#8FD0D6"/>
+<path d="M0 193 Q125 177 250 193 T500 193 T750 193 T1000 193 V200 H0Z" fill="#F3F7F4" opacity=".9"/>
+</svg>
+</header>
+
+<main>
+<section id="servicios"><div class="wrap">
+<h2>Lo que vas a encontrar</h2>
+<div class="grid">
+<div class="card"><h3>Habitaciones cómodas</h3><p>Con aire acondicionado, TV y minibar.</p></div>
+<div class="card"><h3>Desayuno incluido</h3><p>Se sirve en un salón con biblioteca.</p></div>
+<div class="card"><h3>Piletas</h3><p>Para refrescarte en los días de calor.</p></div>
+<div class="card"><h3>Camping y parrillas</h3><p>Espacios de asador y sombra para el día de campo.</p></div>
+<div class="card"><h3>Cochera cubierta</h3><p>Tu auto protegido del sol y la tormenta.</p></div>
+<div class="card"><h3>Frente al río</h3><p>Naturaleza y tranquilidad a pasos de tu habitación.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap about">
+<div>
+<h2>Un lugar para desconectar</h2>
+<p>La hostería está rodeada de vegetación y junto al río Conlara. Es un destino para escapadas en pareja o en familia, con atención cercana y a pocos kilómetros de Tilisarao.</p>
+</div>
+<div class="rate"><b>4,2</b> de 5<p style="margin:8px 0 0">Valoración en Google según los huéspedes. Destacan la ubicación, el desayuno y la atención del personal.</p></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="contact">
+<h2>Reservá tu escapada</h2>
+<p>Escribinos y te confirmamos disponibilidad.</p>
+<p>Teléfono: <a href="tel:+542664168956">0266 416-8956</a></p>
+<p>Ubicación: Renca, San Luis, Argentina</p>
+<p style="margin-top:22px"><a class="btn" href="https://wa.me/5492664168956?text=Hola%2C%20quiero%20reservar">Reservar por WhatsApp</a></p>
+</div>
+</div></section>
+</main>
+<p class="note">Propuesta de diseño de demostración. Textos y datos a confirmar con la hostería.</p>
+</body>
+</html>
